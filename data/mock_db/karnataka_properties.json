@@ -1,0 +1,12 @@
+[
+  {"survey_number":"45/2","owner":"Ramesh Kumar","mortgage":false,"lender":null,"discharge":true},
+  {"survey_number":"78/1","owner":"Suresh B","mortgage":true,"lender":"State Bank of India","discharge":false},
+  {"survey_number":"22/5","owner":"Lakshmi Devi","mortgage":true,"lender":"Canara Bank","discharge":false},
+  {"survey_number":"11/9","owner":"Raghavendra","mortgage":false,"lender":null,"discharge":true},
+  {"survey_number":"66/3","owner":"Prakash N","mortgage":false,"lender":null,"discharge":true},
+  {"survey_number":"90/7","owner":"Kiran M","mortgage":true,"lender":"HDFC Bank","discharge":false},
+  {"survey_number":"12/4","owner":"Anita S","mortgage":false,"lender":null,"discharge":true},
+  {"survey_number":"33/8","owner":"Mahesh R","mortgage":true,"lender":"ICICI Bank","discharge":true},
+  {"survey_number":"55/6","owner":"Deepa K","mortgage":false,"lender":null,"discharge":true},
+  {"survey_number":"101/2","owner":"Vijay P","mortgage":true,"lender":"Axis Bank","discharge":false}
+]

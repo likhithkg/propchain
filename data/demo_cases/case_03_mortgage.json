@@ -1,0 +1,26 @@
+{
+  "property_details": {
+    "owner": "Lakshmi Devi",
+    "survey_number": "22/5",
+    "location": "Mandya",
+    "area_sqft": 3000,
+    "market_value_lakhs": 70
+  },
+  "clause_flags": {
+    "ownership_clear": true,
+    "no_dispute": true,
+    "title_chain_complete": true
+  },
+  "court_trail": [],
+  "encumbrance": {
+    "has_mortgage": true,
+    "status": "active",
+    "lender": "Canara Bank"
+  },
+  "family_tree": {
+    "legal_heirs": ["Lakshmi Devi"],
+    "disputes": false
+  },
+  "risk_score": 50,
+  "risk_label": "MEDIUM"
+}

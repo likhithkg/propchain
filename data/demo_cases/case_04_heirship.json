@@ -1,0 +1,32 @@
+{
+  "property_details": {
+    "owner": "Late Raghavendra",
+    "survey_number": "11/9",
+    "location": "Hassan",
+    "area_sqft": 2600,
+    "market_value_lakhs": 95
+  },
+  "clause_flags": {
+    "ownership_clear": false,
+    "no_dispute": false,
+    "title_chain_complete": false
+  },
+  "court_trail": [
+    {
+      "case_id": "CIV789",
+      "status": "pending",
+      "type": "inheritance dispute",
+      "injunction": false
+    }
+  ],
+  "encumbrance": {
+    "has_mortgage": false,
+    "status": "clear"
+  },
+  "family_tree": {
+    "legal_heirs": ["Son A", "Daughter B", "Wife"],
+    "disputes": true
+  },
+  "risk_score": 85,
+  "risk_label": "HIGH"
+}

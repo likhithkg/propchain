@@ -1,0 +1,13 @@
+{
+  "class_I_heirs": ["son","daughter","widow","mother"],
+  "class_II_heirs": ["father","brother","sister"],
+  "amendment_2005": {
+    "daughters_equal_rights": true,
+    "coparcenary_rights": true
+  },
+  "huf_rules": {
+    "ancestral_property": true,
+    "coparcener_rights": true,
+    "partition_rules": "equal_distribution"
+  }
+}

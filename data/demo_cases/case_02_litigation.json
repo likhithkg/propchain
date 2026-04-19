@@ -1,0 +1,32 @@
+{
+  "property_details": {
+    "owner": "Suresh B",
+    "survey_number": "78/1",
+    "location": "Bengaluru",
+    "area_sqft": 1800,
+    "market_value_lakhs": 120
+  },
+  "clause_flags": {
+    "ownership_clear": false,
+    "no_dispute": false,
+    "title_chain_complete": false
+  },
+  "court_trail": [
+    {
+      "case_id": "CIV456",
+      "status": "pending",
+      "type": "land dispute",
+      "injunction": true
+    }
+  ],
+  "encumbrance": {
+    "has_mortgage": true,
+    "status": "active"
+  },
+  "family_tree": {
+    "legal_heirs": ["Suresh B", "Anil B"],
+    "disputes": true
+  },
+  "risk_score": 90,
+  "risk_label": "HIGH"
+}

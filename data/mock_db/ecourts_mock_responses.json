@@ -1,0 +1,10 @@
+[
+  {"case_id":"CIV123","party_name":"Ramesh Kumar","status":"disposed","case_type":"property dispute","injunction":false},
+  {"case_id":"CIV456","party_name":"Suresh B","status":"pending","case_type":"land dispute","injunction":true},
+  {"case_id":"CIV789","party_name":"Raghavendra","status":"pending","case_type":"inheritance dispute","injunction":false},
+  {"case_id":"CIV321","party_name":"Lakshmi Devi","status":"disposed","case_type":"civil","injunction":false},
+  {"case_id":"CIV654","party_name":"Mahesh R","status":"pending","case_type":"loan default","injunction":true},
+  {"case_id":"CIV987","party_name":"Kiran M","status":"pending","case_type":"mortgage dispute","injunction":true},
+  {"case_id":"CIV159","party_name":"Anita S","status":"disposed","case_type":"property","injunction":false},
+  {"case_id":"CIV753","party_name":"Deepa K","status":"disposed","case_type":"civil","injunction":false}
+]
